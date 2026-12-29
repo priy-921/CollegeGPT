@@ -16,3 +16,6 @@ if st.button("Submit"):
     if question:
         st.write("Your question:", question)
         st.info("RAG pipeline will be integrated here.")
+        st.markdown("---")
+st.write("Welcome to CollegeGPT!")
+st.write("Learn smarter with AI-powered document search.")
